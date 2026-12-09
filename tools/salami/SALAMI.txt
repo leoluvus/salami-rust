@@ -1,0 +1,15 @@
+Salami Rust
+===========
+
+Dieser Ordner ist Salami Rust: Horizon (Minecraft Java Edition 26.3 in Rust),
+gebaut vom Salami Client aus dem Quellcode von Horizon.
+
+Credits: Horizon stammt von Ludovic Marie und den Horizon-Mitwirkenden
+(https://playhorizon.dev). Lizenzen: MIT, LGPL-3.0 und GPL-3.0 – siehe LICENSE und
+LICENSES/. Der Quellcode zu diesem Build liegt als horizon-source.tar.gz beim
+Release auf https://github.com/leoluvus/salami-rust.
+
+Inoffiziell: weder Horizon noch Salami Rust gehören zu Mojang Studios oder
+Microsoft. Minecraft ist eine Marke von Mojang und Microsoft. Dieser Ordner
+enthält nichts von Minecraft: Die Dateien kommen aus deinem eigenen,
+gekauften Minecraft: Java Edition.
